@@ -1,0 +1,28 @@
+[Unit]
+Description=Trilha - progresso pessoal
+After=network.target
+[Service]
+Type=simple
+User=trilha
+Group=trilha
+WorkingDirectory=/opt/trilha/server
+EnvironmentFile=/opt/trilha/trilha.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStartPre=/opt/trilha/venv/bin/python manage.py migrate --noinput
+ExecStart=/opt/trilha/venv/bin/gunicorn --bind 127.0.0.1:8013 --workers 1 --threads 2 --timeout 30 --worker-tmp-dir /tmp trilha.wsgi:application
+Restart=on-failure
+RestartSec=8s
+UMask=0077
+PrivateTmp=true
+PrivateDevices=true
+NoNewPrivileges=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/opt/trilha/var
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+MemoryMax=200M
+CPUQuota=50%
+[Install]
+WantedBy=multi-user.target
