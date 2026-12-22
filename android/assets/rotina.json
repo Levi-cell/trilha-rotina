@@ -1,0 +1,302 @@
+[
+  {
+    "id": "acordar",
+    "start": "06:30",
+    "end": "06:45",
+    "days": "daily",
+    "title": "Acordar e se preparar",
+    "detail": "Higiene, água e roupa para a caminhada.",
+    "kind": "pessoal",
+    "xp": 10
+  },
+  {
+    "id": "caminhada-manha",
+    "start": "06:45",
+    "end": "07:45",
+    "days": "daily",
+    "title": "Caminhar por 1 hora",
+    "detail": "Caminhe em ritmo confortável. Se estiver começando, aumente o tempo aos poucos.",
+    "kind": "caminhada",
+    "xp": 50
+  },
+  {
+    "id": "banho",
+    "start": "07:45",
+    "end": "08:00",
+    "days": "daily",
+    "title": "Tomar banho",
+    "detail": "Troque de roupa e prepare o café da manhã.",
+    "kind": "pessoal",
+    "xp": 10
+  },
+  {
+    "id": "cafe",
+    "start": "08:00",
+    "end": "08:30",
+    "days": "daily",
+    "title": "Tomar café da manhã",
+    "detail": "Tome o café da manhã com calma.",
+    "kind": "refeicao",
+    "xp": 10
+  },
+  {
+    "id": "simulado",
+    "start": "",
+    "end": "",
+    "days": "fortnight",
+    "title": "Fazer o simulado quinzenal",
+    "detail": "Escolha o horário e a duração conforme o edital do concurso atual. Separe as questões erradas e os acertos por chute para revisar na segunda-feira.",
+    "kind": "simulado",
+    "xp": 100
+  },
+  {
+    "id": "concurso-1",
+    "start": "08:30",
+    "end": "09:00",
+    "days": "weekday",
+    "title": "Concurso 1/6 · Revisar de memória",
+    "detail": "Tente responder a perguntas do último dia de estudo antes de conferir. Na segunda após o simulado, comece pelos erros da prova. Depois, faça uma pausa de 10 minutos.",
+    "kind": "concurso",
+    "xp": 40
+  },
+  {
+    "id": "sab-concurso-1",
+    "start": "08:30",
+    "end": "09:00",
+    "days": "saturday",
+    "title": "Concurso 1/6 · Revisar a semana",
+    "detail": "Relembre os assuntos da semana sem consultar o material. Depois, faça uma pausa de 10 minutos.",
+    "kind": "concurso",
+    "xp": 40
+  },
+  {
+    "id": "supera-1",
+    "start": "09:10",
+    "end": "09:40",
+    "days": "weekday",
+    "title": "SUPERA 1/4 · Retomar a atividade",
+    "detail": "Retome a atividade da plataforma no ponto em que parou. Depois, faça uma pausa de 10 minutos.",
+    "kind": "supera",
+    "xp": 30
+  },
+  {
+    "id": "sab-concurso-2",
+    "start": "09:10",
+    "end": "09:40",
+    "days": "saturday",
+    "title": "Concurso 2/6 · Treinar o ponto fraco",
+    "detail": "Resolva questões da matéria em que teve mais dificuldade. Depois, faça uma pausa de 10 minutos.",
+    "kind": "concurso",
+    "xp": 40
+  },
+  {
+    "id": "concurso-2",
+    "start": "09:50",
+    "end": "10:20",
+    "days": "weekday",
+    "title": "Concurso 2/6 · Estudar o tema prioritário",
+    "detail": "Estude um tópico importante do edital que ainda gera dúvidas. Depois, faça uma pausa de 30 minutos.",
+    "kind": "concurso",
+    "xp": 40
+  },
+  {
+    "id": "sab-concurso-3",
+    "start": "09:50",
+    "end": "10:20",
+    "days": "saturday",
+    "title": "Concurso 3/6 · Corrigir questões",
+    "detail": "Confira o gabarito. Refaça os erros e explique a regra. Depois, faça uma pausa de 20 minutos.",
+    "kind": "concurso",
+    "xp": 40
+  },
+  {
+    "id": "sab-concurso-4",
+    "start": "10:40",
+    "end": "11:10",
+    "days": "saturday",
+    "title": "Concurso 4/6 · Revisar outra matéria",
+    "detail": "Revise outro tópico de peso no edital. Depois, faça uma pausa de 10 minutos.",
+    "kind": "concurso",
+    "xp": 40
+  },
+  {
+    "id": "supera-2",
+    "start": "10:50",
+    "end": "11:20",
+    "days": "weekday",
+    "title": "SUPERA 2/4 · Praticar",
+    "detail": "Faça a próxima atividade da plataforma. Depois, faça uma pausa de 10 minutos.",
+    "kind": "supera",
+    "xp": 30
+  },
+  {
+    "id": "sab-concurso-5",
+    "start": "11:20",
+    "end": "11:50",
+    "days": "saturday",
+    "title": "Concurso 5/6 · Misturar questões",
+    "detail": "Alterne as matérias e acompanhe o tempo por questão. Depois, faça uma pausa de 10 minutos.",
+    "kind": "concurso",
+    "xp": 40
+  },
+  {
+    "id": "concurso-3",
+    "start": "11:30",
+    "end": "12:00",
+    "days": "weekday",
+    "title": "Concurso 3/6 · Resolver questões da banca",
+    "detail": "Resolva questões do assunto da manhã antes de olhar o gabarito. Depois, organize os materiais e faça a pausa do almoço.",
+    "kind": "concurso",
+    "xp": 40
+  },
+  {
+    "id": "pausa",
+    "start": "12:00",
+    "end": "12:30",
+    "days": "weekday",
+    "title": "Pausa antes do almoço",
+    "detail": "Guarde os materiais e reserve este tempo para algum imprevisto.",
+    "kind": "pessoal",
+    "xp": 10
+  },
+  {
+    "id": "sab-concurso-6",
+    "start": "12:00",
+    "end": "12:30",
+    "days": "saturday",
+    "title": "Concurso 6/6 · Corrigir e planejar",
+    "detail": "Corrija as questões e escolha dois pontos para revisar na segunda.",
+    "kind": "concurso",
+    "xp": 40
+  },
+  {
+    "id": "almoco",
+    "start": "12:30",
+    "end": "13:30",
+    "days": "daily",
+    "title": "Almoçar e descansar",
+    "detail": "Faça uma pausa para almoçar e descansar.",
+    "kind": "refeicao",
+    "xp": 10
+  },
+  {
+    "id": "concurso-4",
+    "start": "13:30",
+    "end": "14:00",
+    "days": "weekday",
+    "title": "Concurso 4/6 · Estudar a segunda matéria",
+    "detail": "Escolha outra disciplina do edital e estude um tópico por vez. Depois, faça uma pausa de 10 minutos.",
+    "kind": "concurso",
+    "xp": 40
+  },
+  {
+    "id": "supera-3",
+    "start": "14:10",
+    "end": "14:40",
+    "days": "weekday",
+    "title": "SUPERA 3/4 · Fazer exercícios",
+    "detail": "Continue a sequência de exercícios da plataforma. Depois, faça uma pausa de 10 minutos.",
+    "kind": "supera",
+    "xp": 30
+  },
+  {
+    "id": "concurso-5",
+    "start": "14:50",
+    "end": "15:20",
+    "days": "weekday",
+    "title": "Concurso 5/6 · Misturar questões",
+    "detail": "Misture questões das duas matérias. Marque respostas dadas com dúvida. Depois, faça uma pausa de 30 minutos.",
+    "kind": "concurso",
+    "xp": 40
+  },
+  {
+    "id": "lanche",
+    "start": "15:20",
+    "end": "15:50",
+    "days": "daily",
+    "title": "Fazer o lanche da tarde",
+    "detail": "Aproveite o lanche para descansar longe da tela.",
+    "kind": "refeicao",
+    "xp": 10
+  },
+  {
+    "id": "supera-4",
+    "start": "15:50",
+    "end": "16:20",
+    "days": "weekday",
+    "title": "SUPERA 4/4 · Concluir a sessão",
+    "detail": "Finalize a atividade e registre de onde retomar no próximo dia útil. Depois, faça uma pausa de 10 minutos.",
+    "kind": "supera",
+    "xp": 30
+  },
+  {
+    "id": "concurso-6",
+    "start": "16:30",
+    "end": "17:00",
+    "days": "weekday",
+    "title": "Concurso 6/6 · Corrigir os erros",
+    "detail": "Corrija erros e acertos por chute. Escreva uma pergunta para testar cada ponto fraco na próxima revisão.",
+    "kind": "concurso",
+    "xp": 40
+  },
+  {
+    "id": "caminhada-tarde",
+    "start": "17:00",
+    "end": "17:30",
+    "days": "daily",
+    "title": "Caminhar por 30 min",
+    "detail": "Segunda caminhada do dia. Se precisar de um dia mais leve, mantenha apenas a caminhada da manhã.",
+    "kind": "caminhada",
+    "xp": 25
+  },
+  {
+    "id": "casa",
+    "start": "17:30",
+    "end": "18:30",
+    "days": "daily",
+    "title": "Tomar banho e cuidar da casa",
+    "detail": "Tempo para cuidar da casa, resolver pendências e preparar a refeição.",
+    "kind": "pessoal",
+    "xp": 15
+  },
+  {
+    "id": "jantar",
+    "start": "18:30",
+    "end": "19:00",
+    "days": "daily",
+    "title": "Café da noite ou jantar",
+    "detail": "Prefira uma bebida sem cafeína à noite.",
+    "kind": "refeicao",
+    "xp": 10
+  },
+  {
+    "id": "lazer",
+    "start": "19:00",
+    "end": "21:30",
+    "days": "daily",
+    "title": "Aproveitar 2h30 de lazer",
+    "detail": "Duas horas e meia para hobbies, amigos, família ou descanso.",
+    "kind": "lazer",
+    "xp": 20
+  },
+  {
+    "id": "preparar",
+    "start": "21:30",
+    "end": "22:30",
+    "days": "daily",
+    "title": "Preparar o dia seguinte e relaxar",
+    "detail": "Separe o material, cuide da higiene e deixe as telas de lado nos 30 minutos finais.",
+    "kind": "pessoal",
+    "xp": 10
+  },
+  {
+    "id": "sono",
+    "start": "22:30",
+    "end": "06:30",
+    "days": "daily",
+    "title": "Dormir até as 06h30",
+    "detail": "Oito horas reservadas para dormir.",
+    "kind": "sono",
+    "xp": 20
+  }
+]
